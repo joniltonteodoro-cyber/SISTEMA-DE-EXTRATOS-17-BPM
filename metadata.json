@@ -1,0 +1,6 @@
+{
+  "name": "SISTEMA DE GESTÃO DE ALTERAÇÕES – PMMT",
+  "description": "Sistema administrativo completo para gestão de Folhas de Alterações Individuais, leitura inteligente por IA/OCR, organização em pastas e geração oficial de Extratos de Alterações da PMMT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
